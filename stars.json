@@ -1,5 +1,11 @@
 [
   {
+    "full_name": "grafana/k6",
+    "stargazers_count": 32594,
+    "open_issues_count": 746,
+    "forks_count": 1778
+  },
+  {
     "full_name": "upwork/upwork-agent-plugin",
     "stargazers_count": 29,
     "open_issues_count": 0,
@@ -7,93 +13,93 @@
   },
   {
     "full_name": "emscripten-core/emsdk",
-    "stargazers_count": 3720,
-    "open_issues_count": 77,
-    "forks_count": 826
+    "stargazers_count": 3723,
+    "open_issues_count": 78,
+    "forks_count": 824
   },
   {
     "full_name": "feschber/lan-mouse",
-    "stargazers_count": 5580,
-    "open_issues_count": 195,
-    "forks_count": 369
+    "stargazers_count": 5598,
+    "open_issues_count": 197,
+    "forks_count": 374
   },
   {
     "full_name": "EpicGames/lore-desktop",
-    "stargazers_count": 98,
-    "open_issues_count": 8,
-    "forks_count": 17
+    "stargazers_count": 102,
+    "open_issues_count": 9,
+    "forks_count": 20
   },
   {
     "full_name": "EpicGames/Epic-Design-System",
-    "stargazers_count": 67,
+    "stargazers_count": 68,
     "open_issues_count": 0,
-    "forks_count": 12
+    "forks_count": 11
   },
   {
     "full_name": "fivetran/great_expectations",
-    "stargazers_count": 11994,
-    "open_issues_count": 72,
-    "forks_count": 1898
+    "stargazers_count": 12004,
+    "open_issues_count": 73,
+    "forks_count": 1902
   },
   {
     "full_name": "google/elephant-goldfish-model",
-    "stargazers_count": 27525,
-    "open_issues_count": 133,
-    "forks_count": 2055
+    "stargazers_count": 27869,
+    "open_issues_count": 139,
+    "forks_count": 2075
   },
   {
     "full_name": "duckdb/duckdb",
-    "stargazers_count": 44085,
-    "open_issues_count": 1151,
-    "forks_count": 4354
+    "stargazers_count": 44251,
+    "open_issues_count": 1263,
+    "forks_count": 4390
   },
   {
     "full_name": "dagster-io/dagster",
-    "stargazers_count": 16559,
-    "open_issues_count": 2618,
-    "forks_count": 2491
+    "stargazers_count": 16574,
+    "open_issues_count": 2634,
+    "forks_count": 2510
   },
   {
     "full_name": "simoarpe/ziggity",
-    "stargazers_count": 529,
+    "stargazers_count": 531,
     "open_issues_count": 2,
     "forks_count": 30
   },
   {
     "full_name": "LadybirdBrowser/ladybird",
-    "stargazers_count": 72123,
-    "open_issues_count": 910,
-    "forks_count": 3489
+    "stargazers_count": 72631,
+    "open_issues_count": 883,
+    "forks_count": 3503
   },
   {
     "full_name": "comet-ml/opik",
-    "stargazers_count": 23658,
-    "open_issues_count": 220,
-    "forks_count": 2051
+    "stargazers_count": 23692,
+    "open_issues_count": 228,
+    "forks_count": 2070
   },
   {
     "full_name": "mattpocock/skills",
-    "stargazers_count": 351201,
-    "open_issues_count": 229,
-    "forks_count": 29776
+    "stargazers_count": 354919,
+    "open_issues_count": 233,
+    "forks_count": 30048
   },
   {
     "full_name": "oracle/opengrok",
-    "stargazers_count": 5049,
-    "open_issues_count": 564,
+    "stargazers_count": 5048,
+    "open_issues_count": 565,
     "forks_count": 850
   },
   {
     "full_name": "browserslist/browserslist",
-    "stargazers_count": 13595,
-    "open_issues_count": 44,
-    "forks_count": 807
+    "stargazers_count": 13596,
+    "open_issues_count": 41,
+    "forks_count": 810
   },
   {
     "full_name": "l0ng-ai/openidea",
-    "stargazers_count": 15424,
-    "open_issues_count": 504,
-    "forks_count": 1509
+    "stargazers_count": 16295,
+    "open_issues_count": 559,
+    "forks_count": 1612
   },
   {
     "full_name": "runtimerobotics/ros2_gui_installer",
@@ -103,39 +109,39 @@
   },
   {
     "full_name": "IPedrax/BIMCraft",
-    "stargazers_count": 1449,
-    "open_issues_count": 98,
-    "forks_count": 257
+    "stargazers_count": 1485,
+    "open_issues_count": 121,
+    "forks_count": 262
   },
   {
     "full_name": "DavidHDev/react-bits",
-    "stargazers_count": 54461,
-    "open_issues_count": 0,
-    "forks_count": 2790
+    "stargazers_count": 54783,
+    "open_issues_count": 2,
+    "forks_count": 2814
   },
   {
     "full_name": "DavidHDev/canvas-ui",
-    "stargazers_count": 5969,
-    "open_issues_count": 3,
-    "forks_count": 298
+    "stargazers_count": 6043,
+    "open_issues_count": 5,
+    "forks_count": 305
   },
   {
     "full_name": "VoltAgent/awesome-design-md",
-    "stargazers_count": 142172,
-    "open_issues_count": 310,
-    "forks_count": 15359
+    "stargazers_count": 144010,
+    "open_issues_count": 315,
+    "forks_count": 15482
   },
   {
     "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-    "stargazers_count": 165097,
-    "open_issues_count": 92,
-    "forks_count": 17308
+    "stargazers_count": 166599,
+    "open_issues_count": 97,
+    "forks_count": 17458
   },
   {
     "full_name": "viettranx/3dviz-pro-max",
-    "stargazers_count": 1797,
+    "stargazers_count": 1826,
     "open_issues_count": 4,
-    "forks_count": 199
+    "forks_count": 204
   },
   {
     "full_name": "ishitham-labs/ishika-core",
@@ -151,32 +157,26 @@
   },
   {
     "full_name": "google/flatbuffers",
-    "stargazers_count": 26695,
-    "open_issues_count": 381,
-    "forks_count": 3790
+    "stargazers_count": 26700,
+    "open_issues_count": 393,
+    "forks_count": 3797
   },
   {
     "full_name": "ThatOpen/engine_fragment",
-    "stargazers_count": 238,
+    "stargazers_count": 239,
     "open_issues_count": 16,
-    "forks_count": 82
+    "forks_count": 83
   },
   {
     "full_name": "waydroid/waydroid",
-    "stargazers_count": 12706,
-    "open_issues_count": 1009,
-    "forks_count": 584
+    "stargazers_count": 12722,
+    "open_issues_count": 1013,
+    "forks_count": 590
   },
   {
     "full_name": "TokisanGames/Terrain3D",
-    "stargazers_count": 5367,
+    "stargazers_count": 5459,
     "open_issues_count": 90,
-    "forks_count": 469
-  },
-  {
-    "full_name": "tangency-labs/solidcraft",
-    "stargazers_count": 22073,
-    "open_issues_count": 6542,
-    "forks_count": 3210
+    "forks_count": 488
   }
 ]
